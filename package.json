@@ -1,0 +1,32 @@
+{
+  "name": "uniapp-city-meetup",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MIT",
+  "description": "同城社交与活动约伴小程序源码，uni-app + Vue 3 前端与 Java Spring Boot 后端。支持按集合点计算附近活动距离、半径筛选、发起约伴、限额报名、取消释放名额和到期关闭报名，可用于城市徒步、运动搭子与线下兴趣社群。",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev:h5": "uni",
+    "build:h5": "uni build",
+    "build:mp-weixin": "uni build -p mp-weixin"
+  },
+  "dependencies": {
+    "@dcloudio/uni-app": "3.0.0-5030420261029002",
+    "@dcloudio/uni-components": "3.0.0-5030420261029002",
+    "@dcloudio/uni-h5": "3.0.0-5030420261029002",
+    "@dcloudio/uni-mp-weixin": "3.0.0-5030420261029002",
+    "vue": "3.4.21",
+    "vue-i18n": "9.14.5"
+  },
+  "devDependencies": {
+    "@dcloudio/types": "3.4.31",
+    "@dcloudio/uni-cli-shared": "3.0.0-5030420261029002",
+    "@dcloudio/uni-stacktracey": "3.0.0-5030420261029002",
+    "@dcloudio/vite-plugin-uni": "3.0.0-5030420261029002",
+    "@vue/runtime-core": "3.4.21",
+    "rollup": "4.14.3",
+    "vite": "5.2.8"
+  }
+}
